@@ -113,7 +113,7 @@ export const stats = [
   { value: String(person.since), label: "Building in Tanzania since" },
   { value: "3,000+", label: "guides and staff (company estimate)" },
   { value: "20+", label: "honours and awards" },
-  { value: "4", label: "board and committee seats" },
+  { value: "3", label: "board roles" },
 ];
 
 export type Moment = { when: string; title: string; body: string; source?: string };
@@ -205,6 +205,10 @@ export const tags = [
 ];
 
 export const roles = [
+  "Board Member, Global Sustainable Tourism Council (GSTC), September 2026 to September 2029",
+  "Chairperson, Board of Trustees, Association of Women in Tourism Tanzania (AWOTTA), since January 2022",
+  "Board Member, Tourism Academy Advisory Board",
+  "Former Board Member, Ngorongoro Board (three years)",
   "Tourism industry mentor and public speaker",
 ];
 
@@ -215,6 +219,6 @@ export const bio = {
     "Based in Tanzania. Languages: English and Swahili.",
     "Founded Zara Tanzania Adventures (1986), Zara Tanzania Wild Camps (1995) and Zara Tanzania Charity (2009).",
     "Tourism Legend Award 2025–2026 and Certificate of Honor, 100 Africa Most Influential Persons 2026.",
-    "Tourism mentor and public speaker.",
+    "Board Member, Global Sustainable Tourism Council (September 2026 to September 2029); Chairperson, Board of Trustees, Association of Women in Tourism Tanzania (AWOTTA), since January 2022; Board Member, Tourism Academy Advisory Board; former Board Member, Ngorongoro Board (three years); tourism mentor and public speaker.",
   ],
 };

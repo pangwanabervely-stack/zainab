@@ -4,7 +4,7 @@
   "settings.bioFacts.0": "مقيمة في موشي، كليمنجارو، تنزانيا. اللغات: الإنجليزية والسواحيلية.",
   "settings.bioFacts.1": "أسست Zara Tanzania Adventures (1986) وZara Tanzania Wild Camps (1995) وZara Tanzania Charity (2009).",
   "settings.bioFacts.2": "جائزة أسطورة السياحة 2025–2026 وشهادة تقدير، قائمة أكثر 100 شخصية تأثيراً في أفريقيا 2026.",
-  "settings.bioFacts.3": "عضو مجلس إدارة المجلس العالمي للسياحة المستدامة (2026–2029)؛ رئيسة مجلس الأمناء في جمعية المرأة في السياحة بتنزانيا (AWOTTA)؛ مرشدة في قطاع السياحة ومتحدثة عامة.",
+  "settings.bioFacts.3": "عضو مجلس إدارة المجلس العالمي للسياحة المستدامة (من سبتمبر 2026 إلى سبتمبر 2029)؛ رئيسة مجلس الأمناء في جمعية المرأة في السياحة بتنزانيا (AWOTTA)، منذ يناير 2022؛ عضو في المجلس الاستشاري لأكاديمية السياحة؛ عضوة سابقة في مجلس نغورونغورو (ثلاث سنوات)؛ مرشدة في قطاع السياحة ومتحدثة عامة.",
   "settings.nav.0.label": "الرئيسية",
   "settings.nav.1.label": "الملف الشخصي",
   "settings.nav.2.label": "الأثر",
@@ -28,7 +28,7 @@
   "pages.home.blocks.1.items.0.label": "تبني في تنزانيا منذ",
   "pages.home.blocks.1.items.1.label": "مرشد وموظف (تقدير)",
   "pages.home.blocks.1.items.2.label": "تكريماً، لكل منها مصدرها",
-  "pages.home.blocks.1.items.3.label": "مقعد في المجالس واللجان",
+  "pages.home.blocks.1.items.3.label": "مناصب في مجالس الإدارة",
   "pages.home.blocks.2.title": "الأحدث",
   "pages.home.blocks.3.title": "استكشف",
   "pages.home.blocks.3.items.0.label": "الأثر",
@@ -183,7 +183,6 @@
   "pages.recognition.blocks.0.title": "مكرّمة في وطنها وفي أنحاء أفريقيا.",
   "pages.recognition.blocks.3.kicker": "القيادة",
   "pages.recognition.blocks.3.title": "قيادة تتجاوز عملها الخاص.",
-  "pages.recognition.blocks.3.items.2": "مرشدة في قطاع السياحة ومتحدثة أمام الجمهور",
   "pages.story.title": "القصة",
   "pages.story.description": "كيف تركت زينب أنسل مكتب حجز التذاكر لدى الخطوط الجوية التنزانية عام 1986 وأصبحت من رائدات السياحة في شرق أفريقيا.",
   "pages.story.blocks.0.kicker": "القصة",
@@ -246,6 +245,9 @@
   "pages.profile.blocks.7.alts.5": "صورة لزينب أنسل في حديقة",
   "pages.profile.blocks.6.items.3.title": "التوسع إلى سيرنغيتي",
   "pages.profile.blocks.6.items.2.title": "إطلاق Zara Tanzania Wild Camps",
-  "pages.recognition.blocks.3.items.0": "عضو مجلس الإدارة، المجلس العالمي للسياحة المستدامة (GSTC)، 2026–2029",
-  "pages.recognition.blocks.3.items.1": "رئيسة مجلس الأمناء، جمعية المرأة في السياحة بتنزانيا (AWOTTA)"
+  "pages.recognition.blocks.3.items.0": "عضو مجلس الإدارة، المجلس العالمي للسياحة المستدامة (GSTC)، من سبتمبر 2026 إلى سبتمبر 2029",
+  "pages.recognition.blocks.3.items.1": "رئيسة مجلس الأمناء، جمعية المرأة في السياحة بتنزانيا (AWOTTA)، منذ يناير 2022",
+  "pages.recognition.blocks.3.items.4": "مرشدة في قطاع السياحة ومتحدثة أمام الجمهور",
+  "pages.recognition.blocks.3.items.2": "عضو في المجلس الاستشاري لأكاديمية السياحة",
+  "pages.recognition.blocks.3.items.3": "عضوة سابقة في مجلس نغورونغورو (ثلاث سنوات)"
 }

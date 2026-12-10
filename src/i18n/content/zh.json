@@ -4,7 +4,7 @@
   "settings.bioFacts.0": "常居坦桑尼亚乞力马扎罗地区莫希。语言：英语和斯瓦希里语。",
   "settings.bioFacts.1": "创办 Zara Tanzania Adventures（1986）、Zara Tanzania Wild Camps（1995）和 Zara Tanzania Charity（2009）。",
   "settings.bioFacts.2": "旅游传奇奖 2025–2026 及荣誉证书，非洲百位最具影响力人物 2026。",
-  "settings.bioFacts.3": "全球可持续旅游委员会（GSTC）董事（2026–2029）；坦桑尼亚女性旅游协会（AWOTTA）理事会主席；旅游业导师和公共演讲者。",
+  "settings.bioFacts.3": "全球可持续旅游委员会（GSTC）董事（2026年9月至2029年9月）；坦桑尼亚女性旅游协会（AWOTTA）理事会主席（自2022年1月起）；旅游学院顾问委员会成员；曾任恩戈罗恩戈罗委员会成员（三年）；旅游业导师和公共演讲者。",
   "settings.nav.0.label": "首页",
   "settings.nav.1.label": "简介",
   "settings.nav.2.label": "影响",
@@ -28,7 +28,7 @@
   "pages.home.blocks.1.items.0.label": "在坦桑尼亚耕耘至今",
   "pages.home.blocks.1.items.1.label": "名导游与员工（估计）",
   "pages.home.blocks.1.items.2.label": "项荣誉，均附来源",
-  "pages.home.blocks.1.items.3.label": "个董事会与委员会席位",
+  "pages.home.blocks.1.items.3.label": "董事会职务",
   "pages.home.blocks.2.title": "最新",
   "pages.home.blocks.3.title": "探索",
   "pages.home.blocks.3.items.0.label": "影响",
@@ -183,7 +183,6 @@
   "pages.recognition.blocks.0.title": "在家乡与非洲各地备受尊崇。",
   "pages.recognition.blocks.3.kicker": "领导力",
   "pages.recognition.blocks.3.title": "超越自身事业的领导力。",
-  "pages.recognition.blocks.3.items.2": "旅游业导师和公共演讲者",
   "pages.story.title": "故事",
   "pages.story.description": "扎伊纳卜·安塞尔如何在 1986 年离开坦桑尼亚航空的订票柜台，成为东非旅游业的先行者之一。",
   "pages.story.blocks.0.kicker": "故事",
@@ -246,6 +245,9 @@
   "pages.profile.blocks.7.alts.5": "扎伊纳卜·安塞尔在花园中的肖像",
   "pages.profile.blocks.6.items.3.title": "拓展至塞伦盖蒂",
   "pages.profile.blocks.6.items.2.title": "Zara Tanzania Wild Camps 启动",
-  "pages.recognition.blocks.3.items.0": "董事，全球可持续旅游委员会（GSTC），2026–2029",
-  "pages.recognition.blocks.3.items.1": "理事会主席，坦桑尼亚女性旅游协会（AWOTTA）"
+  "pages.recognition.blocks.3.items.0": "董事，全球可持续旅游委员会（GSTC），2026年9月至2029年9月",
+  "pages.recognition.blocks.3.items.1": "理事会主席，坦桑尼亚女性旅游协会（AWOTTA），自2022年1月起",
+  "pages.recognition.blocks.3.items.4": "旅游业导师和公共演讲者",
+  "pages.recognition.blocks.3.items.2": "旅游学院顾问委员会成员",
+  "pages.recognition.blocks.3.items.3": "曾任恩戈罗恩戈罗委员会成员（三年）"
 }

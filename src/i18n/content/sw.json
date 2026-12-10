@@ -4,7 +4,7 @@
   "settings.bioFacts.0": "Anaishi Moshi, Kilimanjaro, Tanzania. Lugha: Kiingereza na Kiswahili.",
   "settings.bioFacts.1": "Alianzisha Zara Tanzania Adventures (1986), Zara Tanzania Wild Camps (1995) na Zara Tanzania Charity (2009).",
   "settings.bioFacts.2": "Tuzo ya Mwanautalii Mashuhuri 2025–2026 na Cheti cha Heshima, 100 Africa Most Influential Persons 2026.",
-  "settings.bioFacts.3": "Mjumbe wa Bodi ya Global Sustainable Tourism Council (2026–2029); Mwenyekiti wa Bodi ya Wadhamini, Association of Women in Tourism Tanzania (AWOTTA); mshauri wa sekta ya utalii na mzungumzaji wa umma.",
+  "settings.bioFacts.3": "Mjumbe wa Bodi ya Global Sustainable Tourism Council (Septemba 2026 hadi Septemba 2029); Mwenyekiti wa Bodi ya Wadhamini, Association of Women in Tourism Tanzania (AWOTTA), tangu Januari 2022; mjumbe wa Tourism Academy Advisory Board; aliyekuwa mjumbe wa Ngorongoro Board (miaka mitatu); mshauri wa sekta ya utalii na mzungumzaji wa umma.",
   "settings.nav.0.label": "Nyumbani",
   "settings.nav.1.label": "Wasifu",
   "settings.nav.2.label": "Athari",
@@ -28,7 +28,7 @@
   "pages.home.blocks.1.items.0.label": "Anajenga Tanzania tangu",
   "pages.home.blocks.1.items.1.label": "waongozaji na wafanyakazi (makadirio)",
   "pages.home.blocks.1.items.2.label": "heshima, kila moja na chanzo chake",
-  "pages.home.blocks.1.items.3.label": "nafasi za bodi na kamati",
+  "pages.home.blocks.1.items.3.label": "nafasi za bodi",
   "pages.home.blocks.2.title": "Za hivi karibuni",
   "pages.home.blocks.3.title": "Gundua",
   "pages.home.blocks.3.items.0.label": "Athari",
@@ -183,7 +183,6 @@
   "pages.recognition.blocks.0.title": "Ameheshimiwa nyumbani na kote Afrika.",
   "pages.recognition.blocks.3.kicker": "Uongozi",
   "pages.recognition.blocks.3.title": "Uongozi zaidi ya kazi yake mwenyewe.",
-  "pages.recognition.blocks.3.items.2": "Mshauri wa sekta ya utalii na mzungumzaji wa umma",
   "pages.story.title": "Hadithi",
   "pages.story.description": "Jinsi Zainab Ansell alivyoacha dawati la tiketi Air Tanzania mwaka 1986 na kuwa mmoja wa waanzilishi wa utalii Afrika Mashariki.",
   "pages.story.blocks.0.kicker": "Hadithi",
@@ -246,6 +245,9 @@
   "pages.profile.blocks.7.alts.5": "Picha ya Zainab Ansell bustanini",
   "pages.profile.blocks.6.items.3.title": "Upanuzi hadi Serengeti",
   "pages.profile.blocks.6.items.2.title": "Zara Tanzania Wild Camps yazinduliwa",
-  "pages.recognition.blocks.3.items.0": "Mjumbe wa Bodi, Global Sustainable Tourism Council (GSTC), 2026–2029",
-  "pages.recognition.blocks.3.items.1": "Mwenyekiti, Bodi ya Wadhamini, Association of Women in Tourism Tanzania (AWOTTA)"
+  "pages.recognition.blocks.3.items.0": "Mjumbe wa Bodi, Global Sustainable Tourism Council (GSTC), Septemba 2026 hadi Septemba 2029",
+  "pages.recognition.blocks.3.items.1": "Mwenyekiti, Bodi ya Wadhamini, Association of Women in Tourism Tanzania (AWOTTA), tangu Januari 2022",
+  "pages.recognition.blocks.3.items.4": "Mshauri wa sekta ya utalii na mzungumzaji wa umma",
+  "pages.recognition.blocks.3.items.2": "Mjumbe wa Tourism Academy Advisory Board",
+  "pages.recognition.blocks.3.items.3": "Aliyekuwa Mjumbe wa Bodi, Ngorongoro Board (miaka mitatu)"
 }

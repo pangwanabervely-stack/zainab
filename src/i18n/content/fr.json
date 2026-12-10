@@ -4,7 +4,7 @@
   "settings.bioFacts.0": "Basée à Moshi, Kilimandjaro, en Tanzanie. Langues : anglais et swahili.",
   "settings.bioFacts.1": "A fondé Zara Tanzania Adventures (1986), Zara Tanzania Wild Camps (1995) et Zara Tanzania Charity (2009).",
   "settings.bioFacts.2": "Tourism Legend Award 2025–2026 et Certificat d’honneur, 100 Africa Most Influential Persons 2026.",
-  "settings.bioFacts.3": "Membre du conseil du Global Sustainable Tourism Council (2026–2029) ; présidente du conseil des administrateurs de l’Association of Women in Tourism Tanzania (AWOTTA) ; mentore du secteur touristique et conférencière.",
+  "settings.bioFacts.3": "Membre du conseil du Global Sustainable Tourism Council (de septembre 2026 à septembre 2029) ; présidente du conseil des administrateurs de l’Association of Women in Tourism Tanzania (AWOTTA), depuis janvier 2022 ; membre du Tourism Academy Advisory Board ; ancienne membre du Ngorongoro Board (trois ans) ; mentore du secteur touristique et conférencière.",
   "settings.nav.0.label": "Accueil",
   "settings.nav.1.label": "Profil",
   "settings.nav.2.label": "Impact",
@@ -28,7 +28,7 @@
   "pages.home.blocks.1.items.0.label": "Elle bâtit en Tanzanie depuis",
   "pages.home.blocks.1.items.1.label": "guides et personnel (est.)",
   "pages.home.blocks.1.items.2.label": "distinctions, chacune avec sa source",
-  "pages.home.blocks.1.items.3.label": "sièges au conseil et en comité",
+  "pages.home.blocks.1.items.3.label": "rôles au sein de conseils",
   "pages.home.blocks.2.title": "Dernières nouvelles",
   "pages.home.blocks.3.title": "Explorer",
   "pages.home.blocks.3.items.0.label": "Impact",
@@ -183,7 +183,6 @@
   "pages.recognition.blocks.0.title": "Honorée chez elle et à travers l’Afrique.",
   "pages.recognition.blocks.3.kicker": "Leadership",
   "pages.recognition.blocks.3.title": "Un leadership qui dépasse son propre travail.",
-  "pages.recognition.blocks.3.items.2": "Mentore du secteur touristique et conférencière",
   "pages.story.title": "Histoire",
   "pages.story.description": "Comment Zainab Ansell a quitté un guichet de billetterie chez Air Tanzania en 1986 pour devenir l’une des pionnières du tourisme en Afrique de l’Est.",
   "pages.story.blocks.0.kicker": "L’histoire",
@@ -246,6 +245,9 @@
   "pages.profile.blocks.7.alts.5": "Portrait de Zainab Ansell dans un jardin",
   "pages.profile.blocks.6.items.3.title": "Expansion vers le Serengeti",
   "pages.profile.blocks.6.items.2.title": "Lancement de Zara Tanzania Wild Camps",
-  "pages.recognition.blocks.3.items.0": "Membre du conseil, Global Sustainable Tourism Council (GSTC), 2026–2029",
-  "pages.recognition.blocks.3.items.1": "Présidente du conseil des administrateurs, Association of Women in Tourism Tanzania (AWOTTA)"
+  "pages.recognition.blocks.3.items.0": "Membre du conseil, Global Sustainable Tourism Council (GSTC), de septembre 2026 à septembre 2029",
+  "pages.recognition.blocks.3.items.1": "Présidente du conseil des administrateurs, Association of Women in Tourism Tanzania (AWOTTA), depuis janvier 2022",
+  "pages.recognition.blocks.3.items.4": "Mentore du secteur touristique et conférencière",
+  "pages.recognition.blocks.3.items.2": "Membre du Tourism Academy Advisory Board",
+  "pages.recognition.blocks.3.items.3": "Ancienne membre du conseil, Ngorongoro Board (trois ans)"
 }
