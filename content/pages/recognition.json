@@ -1,0 +1,58 @@
+{
+  "title": "Recognition",
+  "description": "Awards and honours received by Zainab Ansell, with the story behind each, plus her board and leadership roles.",
+  "blocks": [
+    {
+      "discriminant": "awards",
+      "value": {
+        "kicker": "Recognition",
+        "title": "Honoured at home and across Africa.",
+        "limit": 0,
+        "linkHref": "",
+        "linkLabel": ""
+      }
+    },
+    {
+      "discriminant": "list",
+      "value": {
+        "kicker": "Further recognition",
+        "title": "More honours from her CV.",
+        "items": [
+          "2023: Malkia wa Nguvu recognition for employment creation, Clouds Media Group",
+          "2018–2019: Most Influential Woman in Business and Government, East Africa Tourism and Leisure, CEO Global Pan African Awards",
+          "2018: Humanitarian Award, Vigor Awards International",
+          "2017: Africa Travel 100 Women recognition"
+        ]
+      }
+    },
+    {
+      "discriminant": "list",
+      "value": {
+        "kicker": "Zara Tanzania Adventures",
+        "title": "Awards won by the company she leads.",
+        "items": [
+          "2025 and 2026: Africa’s Leading Adventure Tour Operator, World Travel Awards",
+          "2026: KEP Environmental Award, Best Company in Environmental Conservation in the Kilimanjaro Region",
+          "2025: Certificate of Appreciation for tourism promotion and partnership, Tanzania Tourist Board",
+          "2024: Best Tourism Company of the Year, Tanzania Women’s Industrial Awards",
+          "2023: Best Tour Company of the Year, Tanzania Women’s Industrial Awards",
+          "2022: Africa’s Leading Tour Operator and Tanzania’s Leading Tour Operator, World Travel Awards",
+          "2019: Overall winner at the first Tanzania National Parks (TANAPA) tourism awards, with further TANAPA recognition for mountain climbing, safari operations and camps",
+          "2011: Sustainable Tourism Award, Tanzania Tourist Board"
+        ]
+      }
+    },
+    {
+      "discriminant": "list",
+      "value": {
+        "kicker": "Leadership",
+        "title": "Leadership beyond her own work.",
+        "items": [
+          "Board Member, Global Sustainable Tourism Council (GSTC), 2026–2029",
+          "Chairperson, Board of Trustees, Association of Women in Tourism Tanzania (AWOTTA)",
+          "Tourism industry mentor and public speaker"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "News & Stories",
+  "description": "Stories, profiles and award announcements about Zainab Ansell, from her blog.",
+  "blocks": [
+    {
+      "discriminant": "storyGrid",
+      "value": {
+        "kicker": "News & Stories",
+        "title": "Stories about her, as they are published."
+      }
+    }
+  ]
+}

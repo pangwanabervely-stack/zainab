@@ -1,0 +1,37 @@
+{
+  "title": "Story",
+  "description": "How Zainab Ansell left a ticketing desk at Air Tanzania in 1986 and became one of East Africa’s tourism pioneers.",
+  "blocks": [
+    {
+      "discriminant": "heading",
+      "value": {
+        "kicker": "The Story",
+        "title": "She left the security of a job to build something that did not exist.",
+        "linkHref": "",
+        "linkLabel": ""
+      }
+    },
+    {
+      "discriminant": "richText",
+      "value": {
+        "html": "<p>Before 1986, Zainab Ansell worked as a reservation and ticketing agent at Air Tanzania. Then she saw what Tanzania’s tourism could become, and left to start her own travel agency.</p><p>Four decades on, she is known as Mama Zara: a tourism and hospitality leader, a mentor, and one of the most respected women in African tourism.</p><p><a href=\"/profile\">Read her full profile</a> · <a href=\"/recognition\">Honours</a></p>",
+        "width": "narrow"
+      }
+    },
+    {
+      "discriminant": "timeline",
+      "value": {
+        "kicker": "Timeline",
+        "title": "Forty years, in moments."
+      }
+    },
+    {
+      "discriminant": "quote",
+      "value": {
+        "text": "When you have a dream, follow it. Don’t give up.",
+        "by": "Zainab Ansell",
+        "tone": "dark"
+      }
+    }
+  ]
+}

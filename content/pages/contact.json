@@ -1,0 +1,28 @@
+{
+  "title": "Contact",
+  "description": "Press, speaking and partnership enquiries for Zainab Ansell, with a short bio and key facts.",
+  "blocks": [
+    {
+      "discriminant": "contactForm",
+      "value": {
+        "kicker": "Contact",
+        "title": "Press, speaking and partnership enquiries.",
+        "intro": ""
+      }
+    },
+    {
+      "discriminant": "richText",
+      "value": {
+        "html": "<h2>Her organisations</h2><ul><li><a href=\"https://zaratanzaniaadventures.com/\">Zara Tanzania Adventures</a>: tour operator, based in Moshi</li><li><a href=\"https://tanzaniawildcamps.com/\">Zara Tanzania Wild Camps</a>: hotels, lodges and tented camps</li><li><a href=\"https://zaratanzaniacharity.org/\">Zara Tanzania Charity</a>: education, women’s livelihoods, porter welfare and conservation</li></ul><p>Based in Moshi, Kilimanjaro, Tanzania.</p>",
+        "width": "narrow"
+      }
+    },
+    {
+      "discriminant": "pressKit",
+      "value": {
+        "kicker": "Press kit",
+        "title": "Everything you need to write about her."
+      }
+    }
+  ]
+}

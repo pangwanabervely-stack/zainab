@@ -1,0 +1,72 @@
+{
+  "name": "Zainab Ansell",
+  "alias": "Mama Zara",
+  "since": 1986,
+  "location": "Tanzania",
+  "email": "press@zainabansell.com",
+  "phone": "+255 784 451 000",
+  "phoneHref": "tel:+255784451000",
+  "bioShort": "Zainab Ansell, known as Mama Zara, is one of East Africa’s pioneering tourism and hospitality leaders. In 1986 she left a ticketing job at Air Tanzania to found a travel agency that became Zara Tanzania Adventures. Over four decades she has built a respected tourism ecosystem and championed women’s empowerment, education and responsible travel across Tanzania.",
+  "bioFacts": [
+    "Based in Moshi, Kilimanjaro, Tanzania. Languages: English and Swahili.",
+    "Founded Zara Tanzania Adventures (1986), Zara Tanzania Wild Camps (1995) and Zara Tanzania Charity (2009).",
+    "Tourism Legend Award 2025–2026 and Certificate of Honor, 100 Africa Most Influential Persons 2026.",
+    "Board Member, Global Sustainable Tourism Council (2026–2029); Chairperson, Board of Trustees, Association of Women in Tourism Tanzania (AWOTTA); tourism mentor and public speaker."
+  ],
+  "social": [
+    {
+      "label": "LinkedIn",
+      "href": "https://tz.linkedin.com/in/zainab-ansell-19634b83"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/zainabansell/"
+    },
+    {
+      "label": "X",
+      "href": "https://x.com/zainabansell"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://web.facebook.com/people/ZainabAnsell/61579720120428/"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.youtube.com/@mamazara255"
+    },
+    {
+      "label": "Blog",
+      "href": "https://zainabansell.blogspot.com"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "href": "/profile",
+      "label": "Profile"
+    },
+    {
+      "href": "/impact",
+      "label": "Impact"
+    },
+    {
+      "href": "/story",
+      "label": "Story"
+    },
+    {
+      "href": "/recognition",
+      "label": "Recognition"
+    },
+    {
+      "href": "/notes",
+      "label": "News & Stories"
+    },
+    {
+      "href": "/contact",
+      "label": "Contact"
+    }
+  ]
+}

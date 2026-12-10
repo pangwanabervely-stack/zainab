@@ -1,0 +1,102 @@
+{
+  "title": "Impact",
+  "description": "Opportunity, women, education and the land: what Zainab Ansell’s career has changed for people in Tanzania.",
+  "blocks": [
+    {
+      "discriminant": "cards",
+      "value": {
+        "kicker": "Impact",
+        "title": "What a career looks like when it is built around people.",
+        "linkHref": "",
+        "linkLabel": "",
+        "items": [
+          {
+            "kicker": "Opportunity",
+            "title": "She left a secure job to build jobs for others",
+            "body": "In 1986 she left a ticketing desk at Air Tanzania and started a travel agency. It grew into one of Tanzania’s best-known tourism brands and a source of employment across the region.",
+            "image": "/images/profile/safari-kilimanjaro.jpg",
+            "source": "https://zainabansell.blogspot.com/2026/06/zainab-ansell-and-40-years-of-zara.html"
+          },
+          {
+            "kicker": "Women",
+            "title": "A path through a male-dominated industry",
+            "body": "She built her career where few women led, and has made mentorship and empowerment part of it. In 2025 the Tanzania Women Chamber of Commerce gave her its Top Women Excellence Award.",
+            "image": "/images/profile/mama-smile.jpg",
+            "source": "https://zainabansell.blogspot.com/2025/03/zainab-ansell-winner-of-top-women.html"
+          },
+          {
+            "kicker": "Education",
+            "title": "Strengthening a future, not changing a culture",
+            "body": "In 2009 she began supporting Maasai communities near Ngorongoro, with education at the centre. “We are not destroying your culture,” she says. “We are strengthening your future.”",
+            "image": "/images/profile/children.jpg",
+            "imagePosition": "50% 40%",
+            "source": "https://zainabansell.blogspot.com/2023/01/a-new-mini-van-for-ngorongoro-maasai.html"
+          },
+          {
+            "kicker": "The land",
+            "title": "Sustainability as a responsibility, not a slogan",
+            "body": "On Earth Day 2026 she planted trees alongside her team, not from a boardroom but on the ground. Responsible travel has shaped her work from the start.",
+            "image": "/images/profile/zara-lodge.jpg",
+            "imagePosition": "50% 40%",
+            "source": "https://zainabansell.blogspot.com/2026/05/earth-day-in-action-how-ms-zainab.html"
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "accordion",
+      "value": {
+        "kicker": "Community",
+        "title": "Where the work reaches.",
+        "intro": "Through Zara Tanzania Charity, founded in 2009, and its partners.",
+        "items": [
+          {
+            "title": "Education and child wellbeing",
+            "text": "Supports Moshi Kids Centre and Maasai preschool education: early learning, student sponsorship and learning materials for children from disadvantaged families. Also supports Mandela Primary School and Amani Children’s Home."
+          },
+          {
+            "title": "Women’s livelihoods",
+            "text": "Supports Maasai women through skills development, vocational training and entrepreneurship, including the Maasai Women Empowerment Group."
+          },
+          {
+            "title": "Health",
+            "text": "Builds partnerships that make healthcare and health education easier to reach. In October 2026 the charity partnered with Smile Design Boutique and Dental Horizons for a five-day free dental outreach at Moshi Kids Centre, with 25 Canadian dental professionals."
+          },
+          {
+            "title": "Porter welfare",
+            "text": "Works with the Mount Kilimanjaro Porters Society (MKPS) and other partners to support equipment, first-aid and safety training, health awareness, professional development and more responsible trekking."
+          },
+          {
+            "title": "Conservation and local livelihoods",
+            "text": "Supports tree planting and tree nurseries, Kilimanjaro and coastal clean-ups, the Responsible Wednesday initiative and the Asali beekeeping project, which links conservation with community income. Her businesses also buy from local farmers, artisans and service providers."
+          },
+          {
+            "title": "Tourism for Tanzanians",
+            "text": "Promotes domestic tourism through the Twenzetu Kileleni and Twenzetu Serengeti campaigns, encouraging Tanzanians and institutions to experience the country’s natural heritage."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "quoteGrid",
+      "value": {
+        "kicker": "In her words",
+        "title": "Three things she says often.",
+        "items": [
+          {
+            "text": "When you have a dream, follow it. Don’t give up.",
+            "context": "On her guiding principle"
+          },
+          {
+            "text": "It’s not only business. It’s about helping the community.",
+            "context": "On what tourism is for"
+          },
+          {
+            "text": "It was a test of endurance.",
+            "context": "On starting in 1986"
+          }
+        ]
+      }
+    }
+  ]
+}

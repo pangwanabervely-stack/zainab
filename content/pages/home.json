@@ -1,0 +1,157 @@
+{
+  "title": "Home",
+  "description": "Zainab Ansell, known as Mama Zara: tourism pioneer, mentor and champion of women in Tanzania since 1986.",
+  "blocks": [
+    {
+      "discriminant": "hero",
+      "value": {
+        "eyebrow": "Tanzania · Since 1986",
+        "title": "Four decades of leadership in tourism and community development.",
+        "text": "Zainab Ansell, known as Mama Zara, left a ticketing desk in 1986 and became one of East Africa’s pioneering tourism leaders, opening doors for people, especially women.",
+        "primaryLabel": "Read her story",
+        "primaryHref": "/story",
+        "secondaryLabel": "Recognition",
+        "secondaryHref": "/recognition",
+        "image": "/images/profile/portrait-hero-2026.jpg",
+        "statValue": "1,500+"
+      }
+    },
+    {
+      "discriminant": "stats",
+      "value": {
+        "items": [
+          {
+            "value": "1986",
+            "label": "Building in Tanzania since"
+          },
+          {
+            "value": "3,000+",
+            "label": "guides and staff (company estimate)"
+          },
+          {
+            "value": "20+",
+            "label": "honours and awards"
+          },
+          {
+            "value": "2",
+            "label": "board and committee seats"
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "latestStories",
+      "value": {
+        "title": "Latest",
+        "skip": 0,
+        "count": 4
+      }
+    },
+    {
+      "discriminant": "topics",
+      "value": {
+        "title": "Explore",
+        "items": [
+          {
+            "label": "Impact",
+            "sub": "What she changed for people",
+            "href": "/impact",
+            "image": "/images/profile/tents.jpg",
+            "keyword": ""
+          },
+          {
+            "label": "Story",
+            "sub": "Forty years, in moments",
+            "href": "/story",
+            "image": "/images/profile/mama-studio.jpg",
+            "keyword": ""
+          },
+          {
+            "label": "Recognition",
+            "sub": "Honoured across Africa",
+            "href": "/recognition",
+            "image": "/images/profile/award-ceremony.jpg",
+            "keyword": ""
+          },
+          {
+            "label": "News & Stories",
+            "sub": "Stories about her",
+            "href": "/notes",
+            "image": null,
+            "keyword": ""
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "quote",
+      "value": {
+        "text": "Tourism should create unforgettable experiences while generating long-term positive impact for communities and future generations.",
+        "by": "Zainab Ansell",
+        "tone": "teal"
+      }
+    },
+    {
+      "discriminant": "cards",
+      "value": {
+        "kicker": "Impact",
+        "title": "What a career looks like when it is built around people.",
+        "linkHref": "/impact",
+        "linkLabel": "All impact",
+        "items": [
+          {
+            "kicker": "Opportunity",
+            "title": "She left a secure job to build jobs for others",
+            "body": "In 1986 she left a ticketing desk at Air Tanzania and started a travel agency. It grew into one of Tanzania’s best-known tourism brands and a source of employment across the region.",
+            "image": "/images/profile/safari-kilimanjaro.jpg",
+            "source": "https://zainabansell.blogspot.com/2026/06/zainab-ansell-and-40-years-of-zara.html"
+          },
+          {
+            "kicker": "Women",
+            "title": "A path through a male-dominated industry",
+            "body": "She built her career where few women led, and has made mentorship and empowerment part of it. In 2025 the Tanzania Women Chamber of Commerce gave her its Top Women Excellence Award.",
+            "image": "/images/profile/mama-smile.jpg",
+            "source": "https://zainabansell.blogspot.com/2025/03/zainab-ansell-winner-of-top-women.html"
+          },
+          {
+            "kicker": "Education",
+            "title": "Strengthening a future, not changing a culture",
+            "body": "In 2009 she began supporting Maasai communities near Ngorongoro, with education at the centre. “We are not destroying your culture,” she says. “We are strengthening your future.”",
+            "image": "/images/profile/children.jpg",
+            "imagePosition": "50% 40%",
+            "source": "https://zainabansell.blogspot.com/2023/01/a-new-mini-van-for-ngorongoro-maasai.html"
+          },
+          {
+            "kicker": "The land",
+            "title": "Sustainability as a responsibility, not a slogan",
+            "body": "On Earth Day 2026 she planted trees alongside her team, not from a boardroom but on the ground. Responsible travel has shaped her work from the start.",
+            "image": "/images/profile/zara-lodge.jpg",
+            "imagePosition": "50% 40%",
+            "source": "https://zainabansell.blogspot.com/2026/05/earth-day-in-action-how-ms-zainab.html"
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "awards",
+      "value": {
+        "kicker": "Recognition",
+        "title": "Honoured at home and across Africa.",
+        "limit": 3,
+        "linkHref": "/recognition",
+        "linkLabel": "All honours"
+      }
+    },
+    {
+      "discriminant": "cta",
+      "value": {
+        "kicker": "Press & speaking",
+        "title": "Invite her to speak, or request an interview.",
+        "buttonLabel": "Get in touch",
+        "buttonHref": "/contact",
+        "secondaryLabel": "",
+        "secondaryHref": ""
+      }
+    }
+  ]
+}
